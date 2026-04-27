@@ -1,0 +1,34 @@
+# 🛒 Sistema de Processamento de Pedidos (Order Processing System)
+
+Um sistema back-end de simulação de pedidos de ponta a ponta construído em Java. Este projeto foi desenvolvido para consolidar conceitos avançados de Programação Orientada a Objetos (POO), modelagem de dados e arquitetura de classes.
+
+## 📝 Sobre o Projeto
+
+O programa realiza a leitura de dados de um cliente e de um pedido com $N$ itens. A partir desses dados, o sistema instancia os objetos em memória, relacionando-os através de composição, e por fim exibe um sumário completo do pedido, calculando automaticamente os subtotais de cada item e o valor total da nota.
+
+## 🚀 Tecnologias e Conceitos Aplicados
+
+* **Linguagem:** Java
+* **Composição de Objetos:** Objetos complexos contendo outros objetos (ex: `Order` contendo `Client` e uma Lista de `OrderItem`).
+* **Delegação de Responsabilidade:** Os cálculos financeiros não ficam no programa principal, mas sim encapsulados nas entidades corretas (`OrderItem.subTotal()` e `Order.total()`).
+* **Tipos Enumerados (Enum):** Controle de estado do pedido utilizando a classe `OrderStatus`.
+* **Coleções e Generics:** Manipulação de múltiplas instâncias utilizando `List` e `ArrayList`.
+* **Manipulação de Datas:** Captura do instante do sistema (`new Date()`) e formatação/parsing de dados de texto para datas usando `SimpleDateFormat`.
+
+## 🏗️ Estrutura de Classes (Arquitetura)
+
+O sistema foi modelado seguindo rigorosamente as regras de negócio:
+
+* `Client`: Armazena os dados do cliente (Nome, Email, Data de Nascimento).
+* `Product`: Entidade de catálogo (Nome do Produto e Preço).
+* `OrderItem`: Representa a linha do carrinho de compras. Contém a quantidade, o preço congelado no momento da compra e o próprio `Product`.
+* `Order`: O pedido em si. Guarda o instante da compra, o status (`OrderStatus`), o `Client` associado e a lista de `OrderItem`.
+
+## ⚙️ Como Executar
+
+1. Certifique-se de ter o [Java JDK](https://www.oracle.com/java/technologies/downloads/) instalado na sua máquina.
+2. Clone este repositório ou baixe os arquivos fonte.
+3. Navegue até a pasta `src` via terminal.
+4. Compile o programa principal:
+   ```bash
+   javac application/Program.java

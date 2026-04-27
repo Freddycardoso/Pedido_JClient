@@ -1,14 +1,14 @@
-package src.application;
+package application;
 
 import java.text.SimpleDateFormat;
 import java.util.Locale;
 import java.util.Scanner;
 
-import src.entities.Client;
-import src.entities.Order;
-import src.entities.OrderItem;
-import src.entities.Product;
-import src.entities.enums.OrderStatus;
+import entities.Client;
+import entities.Order;
+import entities.OrderItem;
+import entities.Product;
+import entities.enums.OrderStatus;
 
 import java.util.Date;
 
@@ -66,6 +66,8 @@ public class Program {
                     + String.format("%.2f", item.subTotal()));
         }
         System.out.println("Total price: $" + String.format("%.2f", order.total()));
+
+        sc.close();
     }
 
 }

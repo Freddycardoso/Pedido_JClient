@@ -1,10 +1,10 @@
-package src.entities;
+package entities;
 
 import java.util.ArrayList;
 import java.util.Date;
 import java.util.List;
 
-import src.entities.enums.OrderStatus;
+import entities.enums.OrderStatus;
 
 public class Order {
 
